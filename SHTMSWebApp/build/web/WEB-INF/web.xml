@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.0" xmlns="https://jakarta.ee/xml/ns/jakartaee" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee 
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+    
+    <display-name>SHTMSWebApp</display-name>
+    
+    <!-- Welcome Page Configuration -->
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+    
+    <!-- Servlet Declarations -->
+    <servlet>
+        <servlet-name>AddPatientServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.AddPatientServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>AddDoctorServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.AddDoctorServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>BookAppointmentServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.BookAppointmentServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>RecordVitalsServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.RecordVitalsServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>AdmitPatientServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.AdmitPatientServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>DischargePatientServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.DischargePatientServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>GenerateReportServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.GenerateReportServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>ProcessBillingServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.ProcessBillingServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>GetPatientsServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.GetPatientsServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>GetDoctorsServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.GetDoctorsServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>GetAppointmentsServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.GetAppointmentsServlet</servlet-class>
+    </servlet>
+    
+    <servlet>
+        <servlet-name>ConductConsultationServlet</servlet-name>
+        <servlet-class>za.ac.tut.web.ConductConsultationServlet</servlet-class>
+    </servlet>
+    
+    <!-- Servlet Mappings -->
+    <servlet-mapping>
+        <servlet-name>AddPatientServlet</servlet-name>
+        <url-pattern>/AddPatientServlet.do</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>AddDoctorServlet</servlet-name>
+        <url-pattern>/AddDoctorServlet.do</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>BookAppointmentServlet</servlet-name>
+        <url-pattern>/BookAppointmentServlet.do</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>RecordVitalsServlet</servlet-name>
+        <url-pattern>/RecordVitalsServlet.do</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>AdmitPatientServlet</servlet-name>
+        <url-pattern>/AdmitPatientServlet.do</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>DischargePatientServlet</servlet-name>
+        <url-pattern>/DischargePatientServlet.do</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>GenerateReportServlet</servlet-name>
+        <url-pattern>/GenerateReportServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>ProcessBillingServlet</servlet-name>
+        <url-pattern>/ProcessBillingServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>GetPatientsServlet</servlet-name>
+        <url-pattern>/GetPatientsServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>GetDoctorsServlet</servlet-name>
+        <url-pattern>/GetDoctorsServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>GetAppointmentsServlet</servlet-name>
+        <url-pattern>/GetAppointmentsServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet-mapping>
+        <servlet-name>ConductConsultationServlet</servlet-name>
+        <url-pattern>/ConductConsultationServlet.do</url-pattern>
+    </servlet-mapping>
+    
+    <!-- Session Configuration -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+    
+    <!-- Error Pages -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/error.jsp</location>
+    </error-page>
+    
+    <error-page>
+        <error-code>500</error-code>
+        <location>/error.jsp</location>
+    </error-page>
+    
+</web-app>
